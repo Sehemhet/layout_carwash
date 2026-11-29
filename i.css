@@ -1,0 +1,105 @@
+.logo {
+    position: fixed;
+    left: max(8px, calc((100vw - 1096px) / 2));
+    top: 8px;
+    background-size: cover;
+    background-position: center;
+    background-image:
+        url("images/logo.webp");
+}
+
+.mat {
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.burger * {
+    transition: all 0.5s ease;
+}
+
+.burger {
+    top: 8px;
+    height: 48px;
+    width: 48px;
+    padding: 8px;
+    position: fixed;
+    display: none;
+    right: max(16px, calc((100vw - 1084px) / 2));
+    border: 1px solid rgba(0, 0, 0, 0);
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.mat {
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.l64 {
+    margin-left: 64px;
+}
+
+.s1 {
+    background-size: cover;
+    background-position: center;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("images/_1.webp");
+}
+
+
+article img{
+    max-height: 192px;
+}
+
+.nav {
+    position: absolute;
+    top: 0;       /* Обязательно задаём top: 0 и bottom: 0, чтобы блок растянулся на всю высоту main */
+    bottom: 0;
+    right: max(8px, calc((100vw - 1112px) / 2));
+    width: 40px;
+    pointer-events: none; /* Чтобы пустое пространство полосы не перекрывало клики по сайту */
+}
+
+.block1,
+.block2,
+.block3 {
+    pointer-events: auto; /* Возвращаем кликабельность самим кнопкам */
+}
+
+.block1 {
+    margin-top: calc(100vh - 104px);
+    top: calc(100vh - 48px);
+}
+
+/* 2. Вторая кнопка: стартует внизу 2-го экрана (отступ от 1-й кнопки равен высоте одного экрана) */
+.block2 {
+    margin-top: calc(100vh - 80px);
+    top: calc(100vh - 96px);
+}
+
+/* 3. Третья кнопка: стартует внизу 3-го экрана */
+.block3 {
+    margin-top: calc(100vh - 32px);
+    top: calc(100vh - 144px);
+}
+
+tbody > tr:nth-child(even) {
+    background-color: var(--c3);
+}
+
+
+
+
+
+
+/*
+* {
+    border:0.1px solid var(--c7);
+}
+
+
