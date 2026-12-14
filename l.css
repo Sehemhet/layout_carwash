@@ -1,0 +1,162 @@
+:root {
+    --c1:#252628;   /* фон */
+    --c2:#2C2E2F;   /* блоки */
+    --c3:#353638;   /* линие контуры */
+
+    --c4:#FFFFFF;   /* текст основной*/
+    --c5:#868B8F;   /* текст второстепенный */
+    --c6:#302b2b;   /* текст заглавный */
+
+    --c7:#5CB6FF;   /* акцентный */
+    --c8:#197ED1;   /* выделеный наведение */
+    --c9:#022da2;   /* интерактив активность */
+
+    --c10:rgba(37, 38, 40, 0.1); /* матовое стекло */
+
+    --hs: 100vh;       /* высота экрана */
+    --hb: 160px;
+    --sf: 56px;        /* высота поля */
+    --si: 40px;        /* высота иконки */
+
+    --ws: 1120px;      /* ширина экрана*/
+    --wf: 128px;       /* ширина кнопки */
+    --wr: 160px;        /* ширина строки */
+    --wb: 220px;        /* ширина строки */
+
+    --all: 100%;         /* 100% */
+    --s: 4px;
+    --m: 8px;
+}
+
+.p8 {padding:8px;}
+
+.h {height: var(--all);}
+.hf {height: var(--sf);}
+.mhf {min-height: var(--sf);}
+.mh {min-height: var(--hs);}
+.hi {height: var(--si);}
+.hb {min-height: var(--hb);}
+
+.w {width: var(--all);}
+.wf {width: var(--sf);}
+.ws {max-width: var(--ws);}
+.wmax {min-width: var(--all);}
+.btn {width: var(--wf);}
+.wi {width: var(--si);}
+
+._m_ {margin:0 auto;}
+
+.ps {padding:72px 56px 56px 8px;}
+.bri {border-radius: var(--si);}
+.brf {border-radius: var(--sf);}
+.brb {border-radius: var(--m);}
+.hid {overflow: hidden;}
+.p8 {padding:8px;}
+
+.c1 {color:var(--c1);}
+.c2 {color:var(--c2);}
+.c3 {color:var(--c3);}
+
+.c4 {color:var(--c4);}
+.c5 {color:var(--c5);}
+.c6 {color:var(--c6);}
+
+.c7 {color:var(--c7);}
+.c7:hover {color:var(--c8);}
+.c7:active {color:var(--c9);}
+.c8 {color:var(--c8);}
+.c9 {color:var(--c9);}
+.c10 {color:var(--c10);}
+
+
+.b1 {background-color:var(--c1);}
+.b2 {background-color:var(--c2);}
+.b3 {background-color:var(--c3);}
+
+.b4 {background-color:var(--c4);}
+.b5 {background-color:var(--c5);}
+.b6 {background-color:var(--c6);}
+
+.b7 {background-color:var(--c7);}
+.b8 {background-color:var(--c8);}
+.b9 {background-color:var(--c9);}
+
+.b10 {background-color:var(--c10);}
+
+.b_ {border:1px solid var(--c3);}
+
+.z_1 {z-index:-1;}
+.z1 {z-index:1;}
+.z2 {z-index:2;}
+.z3 {z-index:3;}
+.z4 {z-index:4;}
+.z5 {z-index:5;}
+.z6 {z-index:6;}
+.z7 {z-index:7;}
+.z8 {z-index:8;}
+.z9 {z-index:9;}
+
+/* --- Флексы и отображение --- */
+.f {display:flex;}
+.dn {display:none;}
+.fw {flex-wrap:wrap;}
+.fwn {flex-wrap:nowrap;}
+.fr {flex-direction:row;}
+.frr {flex-direction:row-reverse;}
+.fc {flex-direction:column;}
+.fcr {flex-direction:column-reverse;}
+.fac {align-content:center;}
+
+/* Выравнивание по главной оси (Justify Content) */
+.f_ {justify-content:flex-start;}
+._f {justify-content:flex-end;}
+.f_f {justify-content:space-between;}
+._f_f_ {justify-content:space-around;}
+._f_ {justify-content:center;}
+.f_wr {flex:0 1 var(--wr);}
+.f_wb {flex:1 1 var(--wb);}
+
+/* Выравнивание по поперечной оси (Align Items) */
+._fa_ {align-items:center;}
+._fa {align-items:flex-end;}
+.fa_ {align-items:flex-start;}
+.fas {align-items:stretch;}
+
+
+/* --- Типографика --- */
+.t {text-transform:lowercase;}
+.T {text-transform:uppercase;}
+._t_ {text-align:center;}
+._t {text-align:end;}
+.t_ {text-align:start;}
+.Tt {text-transform:capitalize;}
+.t_nw {white-space:nowrap;}
+.t_t {text-align:justify;}
+
+/* --- Отступы  --- */
+.g4 {gap: 0.25rem;}
+.g8 {gap: 0.5rem;} 
+.g16 {gap: 1rem;}
+.g24 {gap: 1.5rem;}
+.g32 {gap: 2rem;}
+.g48 {gap: 3rem;}
+.g64 {gap: 4rem;}
+
+._t {top:0;}
+._t8 {top:8px;}
+._b {bottom:0;}
+._r {right:0;}
+._l {left:0;}
+
+._b4 {bottom:var(--s);}
+._l4 {left:var(--s);}
+
+.w_btn_b {width:calc(100% - var(--s)*2)}
+.abs {position: absolute;}
+.fix {position:fixed;}
+.rel {position:relative;}
+.sti {position:sticky;}
+
+.ts { font-size: clamp(0.625rem, 0.5vw + 0.375rem, 0.75rem); } /* 10–12px */
+.tm { font-size: clamp(0.75rem, 0.75vw + 0.375rem, 1rem); }  /* 12–16px */
+.tb { font-size: clamp(1rem, 1vw + 0.375rem, 1.25rem); }     /* 16–20px */

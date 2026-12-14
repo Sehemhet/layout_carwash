@@ -1,0 +1,78 @@
+.sb {
+    right: max(0px, calc((100vw - var(--ws)) / 2) + 0px);
+    height: calc(var(--hs) - var(--sf));
+}
+
+.blur {
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+}
+
+.nav {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.img1 {
+    background-size: cover;
+    background-position: center;
+        background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("images/wp.webp");
+}
+
+.burger__line_1,
+.burger__line_2,
+.burger__line_3 {
+    height:2px;
+}
+.burger__line_1 {
+    top:8px;
+    left:20%;
+    width:60%;
+}
+.burger__line_2 {
+    top:50%;
+    transform:translateY(-50%);
+    left:10%;
+    width:80%
+}
+.burger__line_3 {
+    bottom:8px;
+    left:20%;
+    width:60%;
+}
+
+.burger_cross {
+    display:flex;
+    justify-content:space-between;
+    flex-direction:column;
+    align-items:flex-start;
+}
+.burger_cross .burger__line_1 {
+    transform: rotate(45deg) translateY(-50%);
+    top:18px;
+}
+.burger_cross .burger__line_2 {
+    display:none;
+}
+.burger_cross .burger__line_3 {
+    transform: rotate(-45deg) translateY(50%);
+    bottom: 18px;
+}
+
+
+.burger_menu {
+    transform: scale(0);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.5s, opacity 0.5s, visibility 0s 0.5s;
+}
+
+
+.burger_menu_open {
+    transform: scale(1);
+    opacity: 1;
+    visibility: visible;
+    transition: transform 0.5s, opacity 0.5s, visibility 0s;
+}
